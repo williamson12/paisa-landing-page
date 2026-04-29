@@ -79,9 +79,9 @@ export function FeaturesBento() {
                 transition={{ duration: 0.2, ease: "easeOut" }}
                 className="flex-1 flex justify-center w-full"
               >
-                <div className="relative w-full max-w-[260px] md:max-w-[300px] aspect-[9/19.5] rounded-[3rem] p-[6px] bg-[#1a1a1a] shadow-2xl phone-frame cursor-pointer">
+                <div className="relative w-full max-w-[260px] md:max-w-[300px] aspect-[9/19.5] rounded-[3rem] p-[6px] bg-[#0A0A0A] shadow-[0_30px_60px_-15px_rgba(0,0,0,0.8)] phone-frame cursor-pointer">
                   <div className="absolute top-0 inset-x-0 h-6 flex justify-center z-20 pt-3">
-                    <div className="w-20 h-5 bg-black rounded-full shadow-[inset_0_0_2px_rgba(255,255,255,0.1)]" />
+                    <div className="w-20 h-5 bg-[#050505] rounded-full shadow-[inset_0_0_2px_rgba(255,255,255,0.05)] border border-white/[0.02]" />
                   </div>
                   <div className="w-full h-full rounded-[2.6rem] overflow-hidden bg-black">
                     <img src={feat.img} alt={feat.title} className="w-full h-full object-cover" />

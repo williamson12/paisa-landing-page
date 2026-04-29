@@ -25,10 +25,10 @@ export function Navbar() {
             href="https://paisa-app.netlify.app/"
             target="_blank"
             rel="noopener noreferrer"
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.98, opacity: 0.9 }}
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.98 }}
             transition={{ duration: 0.2, ease: "easeOut" }}
-            className="h-10 flex items-center justify-center px-5 rounded-full bg-primary text-black font-bold text-[13px] hover:bg-primary/90 transition-colors"
+            className="h-10 flex items-center justify-center px-5 rounded-full bg-primary text-black font-semibold text-[13px] hover:shadow-[0_0_15px_rgba(214,255,62,0.3)] transition-all"
           >
             Get Access
           </motion.a>

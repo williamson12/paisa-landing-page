@@ -65,13 +65,13 @@ export function EmailCTA() {
               
               <motion.button
                 type="submit"
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.98, opacity: 0.9 }}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
                 transition={{ duration: 0.2, ease: "easeOut" }}
                 disabled={status === "loading" || status === "success"}
-                className="bg-primary text-black px-8 py-4 rounded-full font-bold text-[15px] transition-colors hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap"
+                className="bg-primary text-black px-8 py-4 rounded-full font-semibold text-[15px] transition-all hover:shadow-[0_0_20px_rgba(214,255,62,0.3)] disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap"
               >
-                {status === "loading" ? "Wait..." : status === "success" ? "You're in" : ":>Send"}
+                {status === "loading" ? "Wait..." : status === "success" ? "You're in" : "Send"}
               </motion.button>
             </div>
             

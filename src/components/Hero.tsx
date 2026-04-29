@@ -27,28 +27,18 @@ export function Hero() {
             Paisa turns chaotic UPI spends and end-of-month panic into clear, actionable guidance.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+          <div className="flex w-full sm:w-auto mt-4">
             <motion.a 
               href="https://paisa-app.netlify.app/"
               target="_blank"
               rel="noopener noreferrer"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98, opacity: 0.9 }}
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="h-14 flex items-center justify-center px-8 rounded-full bg-primary text-black font-bold text-[15px] hover:bg-primary/90 transition-colors w-full sm:w-auto"
+              className="h-14 flex items-center justify-center px-10 rounded-full bg-primary text-black font-semibold text-[15px] hover:shadow-[0_0_20px_rgba(214,255,62,0.3)] transition-all w-full sm:w-auto"
             >
               Get Early Access
             </motion.a>
-            <motion.button 
-              onClick={() => document.getElementById("features")?.scrollIntoView({ behavior: "smooth" })}
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98, opacity: 0.9 }}
-              transition={{ duration: 0.2, ease: "easeOut" }}
-              className="h-14 flex items-center justify-center gap-2 px-8 rounded-full bg-white/[0.03] text-white font-medium hover:bg-white/[0.06] transition-colors border border-white/[0.04] w-full sm:w-auto text-[15px]"
-            >
-              See how it works
-              <ChevronRight className="w-4 h-4 text-white/40" />
-            </motion.button>
           </div>
         </motion.div>
 

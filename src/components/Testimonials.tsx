@@ -36,10 +36,10 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-              className="flex flex-col"
+              className="flex flex-col p-8 rounded-3xl bg-glass hover:bg-white/[0.04] transition-colors"
             >
-              <p className="text-white/60 text-lg leading-relaxed font-medium mb-6">"{t.quote}"</p>
-              <p className="text-white font-bold text-sm mt-auto">— {t.author}</p>
+              <p className="text-white/60 text-[15px] leading-relaxed font-medium mb-6">"{t.quote}"</p>
+              <p className="text-white font-bold text-sm mt-auto tracking-tight">— {t.author}</p>
             </motion.div>
           ))}
         </div>

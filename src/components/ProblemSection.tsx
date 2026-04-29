@@ -23,16 +23,16 @@ export function ProblemSection() {
           UPI made spending invisible.
         </motion.p>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-6">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="flex flex-col items-center"
+            className="flex flex-col items-start text-left p-8 rounded-3xl bg-glass hover:bg-white/[0.04] transition-colors"
           >
-            <h3 className="text-xl font-bold text-white mb-3">Death by small cuts</h3>
-            <p className="text-white/40 text-sm font-medium leading-relaxed max-w-xs">
+            <h3 className="text-xl font-bold text-white mb-3 tracking-tight">Death by small cuts</h3>
+            <p className="text-white/40 text-[15px] font-medium leading-relaxed">
               "It's just ₹40 for chai." "It's just ₹260 for Swiggy." 
               Suddenly, ₹8,000 has vanished.
             </p>
@@ -43,10 +43,10 @@ export function ProblemSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
-            className="flex flex-col items-center"
+            className="flex flex-col items-start text-left p-8 rounded-3xl bg-glass hover:bg-white/[0.04] transition-colors"
           >
-            <h3 className="text-xl font-bold text-white mb-3">Day 25 blues</h3>
-            <p className="text-white/40 text-sm font-medium leading-relaxed max-w-xs">
+            <h3 className="text-xl font-bold text-white mb-3 tracking-tight">Day 25 blues</h3>
+            <p className="text-white/40 text-[15px] font-medium leading-relaxed">
               Checking your balance with one eye closed because you know you only have ₹600 left.
             </p>
           </motion.div>
@@ -56,10 +56,10 @@ export function ProblemSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4 }}
-            className="flex flex-col items-center"
+            className="flex flex-col items-start text-left p-8 rounded-3xl bg-glass hover:bg-white/[0.04] transition-colors"
           >
-            <h3 className="text-xl font-bold text-white mb-3">Useless trackers</h3>
-            <p className="text-white/40 text-sm font-medium leading-relaxed max-w-xs">
+            <h3 className="text-xl font-bold text-white mb-3 tracking-tight">Useless trackers</h3>
+            <p className="text-white/40 text-[15px] font-medium leading-relaxed">
               Most apps just show you a pie chart of what you already spent. 
               How does that help now?
             </p>
